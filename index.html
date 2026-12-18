@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Amir Daniyal Karim | Beyond the Finish Line (SAMPLE)</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#123C4A;--ocean:#246B78;--sea:#8CC5C1;--coral:#F18B78;--off:#F5F7F4;--ink:#18323a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:18px/1.75 Lato,system-ui,sans-serif;color:var(--ink);background:var(--off)}
+h1,h2,h3,.num{font-family:"Playfair Display",Georgia,serif;line-height:1.12}
+h1{font-size:clamp(2.8rem,10vw,5.2rem);font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,6vw,3rem);font-weight:700;color:var(--deep)}
+h3{font-size:1.5rem;font-weight:500;font-style:italic;color:var(--ocean);margin:34px 0 10px}
+a{color:inherit}a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+section{padding:84px 0;scroll-margin-top:50px}
+.kicker{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--ocean);margin-bottom:10px}
+.note{background:var(--deep);color:var(--sea);text-align:center;font-size:.78rem;letter-spacing:.08em;padding:6px 12px;border-bottom:1px solid #246B78}
+nav{position:sticky;top:0;z-index:5;background:rgba(18,60,74,.96);overflow-x:auto;white-space:nowrap;padding:13px 24px}
+nav a{color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;margin-right:22px}
+.btn{display:inline-block;padding:14px 26px;border-radius:50px;font-weight:700;text-decoration:none;margin:8px 10px 0 0}
+.btn.c{background:var(--coral);color:var(--deep)}
+.btn.o{border:2px solid var(--sea);color:#fff}
+.photo{border-radius:20px;overflow:hidden;background:linear-gradient(150deg,var(--ocean),var(--deep));position:relative}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+.photo:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(140,197,193,.28),transparent 60%);pointer-events:none}
+.photo img+*{display:none}
+/* hero */
+#top{background:var(--deep);color:#fff;padding:64px 0 76px}
+.hero{display:grid;gap:36px;align-items:center}
+.hero .photo{aspect-ratio:16/9}
+.hero .tag{color:var(--sea);font-size:1.15rem;margin:14px 0 6px;font-weight:700}
+.hero .sub{font-family:"Playfair Display",serif;font-style:italic;font-size:1.6rem;color:var(--coral)}
+.hero p.l{max-width:34ch;margin:16px 0 14px}
+/* facts */
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:28px;border-top:2px solid var(--deep)}
+.facts div{padding:16px 8px 16px 0;border-bottom:1px solid #c9d6d3}
+.facts dt{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ocean);font-weight:700}
+.facts dd{font-family:"Playfair Display",serif;font-size:1.15rem;color:var(--deep)}
+/* about */
+#about{background:#fff}
+.split{display:grid;gap:40px}
+.split .photo{aspect-ratio:4/5;max-width:440px}
+.split h3:first-of-type{margin-top:0}
+.split p{margin-bottom:14px}
+ul.c{list-style:none;padding:0}
+ul.c li{position:relative;padding-left:26px;margin-bottom:10px}
+ul.c li:before{content:"";position:absolute;left:0;top:.75em;width:12px;height:2px;background:var(--coral)}
+.box{padding:30px 28px;margin-bottom:16px;border-radius:40px 12px}
+.box:nth-of-type(even){border-radius:12px 40px}
+.box h2{font-size:1.7rem;margin-bottom:12px}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.box.dark{background:var(--ocean);color:#fff}
+.box.dark h2{color:#fff}
+.box.light{background:#FBE3DA;color:var(--ink)}
+.box.light h2{color:var(--deep)}
+.box.dark ul.c li:before{background:var(--coral)}
+/* numbers */
+#numbers{background:var(--sea)}
+#numbers h2,#numbers .kicker{color:var(--deep)}
+.cards{display:grid;gap:16px;margin:30px 0 56px}
+.card{background:var(--off);border-radius:16px;padding:26px}
+.card small{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;color:var(--ocean)}
+.num{display:block;font-size:3.6rem;font-weight:700;color:var(--deep)}
+.card em{font-style:normal;font-size:.9rem}
+.row{display:grid;grid-template-columns:48px 1fr 74px;gap:12px;align-items:center;margin-bottom:12px;font-weight:700;color:var(--deep)}
+.track{height:14px;background:rgba(18,60,74,.15);border-radius:8px}
+.track i{display:block;height:100%;background:var(--ocean);border-radius:8px}
+.row.last i{background:var(--coral)}
+/* timeline */
+.tl{border-left:2px solid var(--sea);margin:34px 0 0 8px}
+.tl div{position:relative;padding:0 0 30px 28px}
+.tl div:before{content:"";position:absolute;left:-8px;top:10px;width:14px;height:14px;border-radius:50%;background:var(--coral);border:3px solid var(--off)}
+.tl b{font-family:"Playfair Display",serif;font-size:1.7rem;color:var(--deep);display:block}
+.tl ul{list-style:none;padding:0}
+/* training */
+#training{background:#fff}
+.big{display:flex;gap:30px;margin:22px 0}
+.big div{font-family:"Playfair Display",serif;font-size:4rem;line-height:1;color:var(--deep)}
+.big span{display:block;font:700 .75rem Lato;letter-spacing:.14em;text-transform:uppercase;color:var(--ocean);margin-top:6px}
+.quote{font-family:"Playfair Display",serif;font-style:italic;font-size:1.35rem;color:var(--ocean);border-left:4px solid var(--coral);padding-left:18px;margin-top:22px}
+/* next */
+#next{background:var(--deep);color:#fff}
+#next h2,#next .kicker{color:#fff}
+#next .kicker{color:var(--sea)}
+.two{display:grid;gap:34px;margin-top:32px}
+.two h3{color:var(--coral);font-style:normal;margin-top:0}
+.close{font-family:"Playfair Display",serif;font-style:italic;font-size:1.5rem;margin-top:36px;color:var(--sea)}
+/* gallery */
+.gal{display:grid;gap:16px;margin-top:30px}
+.gal .photo{aspect-ratio:4/3}
+.gal figcaption{position:absolute;left:16px;bottom:12px;color:#fff;font-size:.85rem;font-weight:700;z-index:1}
+/* contact */
+#contact{background:var(--sea)}
+#contact h2{color:var(--deep)}
+.links{margin:26px 0;display:grid;gap:4px}
+.links b{display:inline-block;min-width:110px;color:var(--ocean)}
+.links span{text-decoration:underline;text-decoration-style:dotted}
+footer{background:var(--deep);color:#d7e8e6;text-align:center;font-size:.85rem;padding:30px 24px}
+@media(min-width:760px){
+.hero{grid-template-columns:1fr 1.25fr}
+.facts{grid-template-columns:repeat(3,1fr);column-gap:26px}
+.split{grid-template-columns:.8fr 1.2fr;gap:64px}
+.cards{grid-template-columns:repeat(3,1fr)}
+.two{grid-template-columns:1fr 1fr;gap:64px}
+.gal{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="note">SAMPLE / DUMMY · FICTIONAL ATHLETE</div>
+<nav aria-label="Sections"><a href="#top">Home</a><a href="#about">About</a><a href="#numbers">Numbers</a><a href="#achievements">Achievements</a><a href="#training">Training</a><a href="#next">Next</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+
+<header id="top"><div class="wrap hero">
+<div>
+<p class="kicker" style="color:var(--sea)">Amir Daniyal Karim</p>
+<h1>AMIR DANIYAL KARIM</h1>
+<p class="sub">Beyond the Finish Line.</p>
+<p class="tag">Competitive Swimmer | Future Psychology Student</p>
+<p class="l">I swim with purpose, grow through every challenge, and believe that every second in the water has a story behind it.</p>
+<a class="btn c" href="#about">Explore My Journey</a><a class="btn o" href="#contact">Get in Touch</a>
+</div>
+<div class="photo"><img src="images/hero.jpg" alt="Swimmer doing freestyle in a pool lane, wearing a white cap and mirrored goggles" onerror="this.remove()"></div>
+</div></header>
+
+<section style="padding:60px 0"><div class="wrap">
+<p class="kicker">Quick facts</p>
+<dl class="facts">
+<div><dt>Born</dt><dd>14 March 2008</dd></div>
+<div><dt>Nationality</dt><dd>Bruneian</dd></div>
+<div><dt>Height</dt><dd>181 cm</dd></div>
+<div><dt>Weight</dt><dd>72 kg</dd></div>
+<div><dt>Education</dt><dd>Pre-university, Sample College (2027)</dd></div>
+<div><dt>Club</dt><dd>Sample Aquatic Club (since 2020)</dd></div>
+<div><dt>Events</dt><dd>50m, 100m &amp; 200m Freestyle</dd></div>
+<div><dt>Languages</dt><dd>Malay &amp; English</dd></div>
+<div><dt>Academic Interest</dt><dd>Islamic Psychology, IIUM (2027 intake)</dd></div>
+</dl></div></section>
+
+<section id="about"><div class="wrap split">
+<div class="photo"><img src="images/about.jpg" alt="Silhouette of a swimmer from behind at the edge of a pool, looking out at the sea" onerror="this.remove()"></div>
+<div>
+<p class="kicker">More than just swimming</p>
+<div class="box dark"><h2>About Me</h2>
+<p style="margin-top:14px">I'm Amir Daniyal Karim, a competitive swimmer who believes that growth happens both in and out of the pool.</p>
+<p>My swimming journey began when I was just five years old. Since then, the pool has become more than just a place to compete. It has taught me discipline, patience, and the value of showing up even when progress feels slow.</p>
+<p>Today, I balance six training days a week with my pre-university studies. Beyond sports, I'm curious about human behaviour, particularly how the mind influences performance.</p>
+<p>I'm still learning, still improving, and always looking for the next opportunity to grow.</p>
+</div>
+<div class="box light"><h2>Why Swimming?</h2>
+<p>It started with a simple goal: feeling safe and confident in the water.</p>
+<p>But I stayed for something bigger.</p>
+<p>Swimming gives me an honest measure of progress. Every second matters, and every improvement reflects the effort behind it.</p>
+<p>It has taught me to stay focused, handle setbacks, and keep moving forward—even after a race doesn't go as planned.</p>
+</div>
+<div class="box dark"><h2>Beyond Physical Strength: My Interest in Islamic Psychology</h2>
+<p>Before major races, I noticed how much my thoughts could affect my physical performance.</p>
+<p>That experience sparked my curiosity about the connection between the mind, emotions, and athletic performance.</p>
+<p>I'm particularly interested in Islamic Psychology because it approaches human well-being through the relationship between the mind, faith, character, and soul.</p>
+<p>One of my long-term ambitions is to understand these connections more deeply and, hopefully, support young athletes who face the mental challenges of competitive sports.</p>
+</div>
+<div class="box light"><h2>Why IIUM?</h2>
+<p>For me, education is another part of becoming a better athlete and a better person.</p>
+<p>I'm interested in pursuing Psychology at the International Islamic University Malaysia (IIUM) because:</p>
+<ul class="c"><li>Its academic offerings include Islamic perspectives on psychology.</li><li>The programme offers an English-language learning environment.</li><li>Its Islamic values align with the kind of personal and academic growth I seek.</li></ul>
+<p>I also hope to continue swimming, represent the university, and contribute to its sporting community.</p>
+</div></div></div></section>
+
+<section id="numbers"><div class="wrap">
+<p class="kicker">The numbers behind the journey</p>
+<h2>Personal Bests</h2>
+<p style="margin-top:8px">Long Course (50m Pool)</p>
+<div class="cards">
+<div class="card"><small>50m Freestyle</small><span class="num">23.86</span><em>seconds</em></div>
+<div class="card"><small>100m Freestyle</small><span class="num">52.48</span><em>seconds</em></div>
+<div class="card"><small>200m Freestyle</small><span class="num">1:55.72</span><em>minutes</em></div>
+</div>
+<h2 style="font-size:2rem">100m Freestyle: A Journey of Progress</h2>
+<p style="margin:8px 0 24px">Every race is another opportunity to improve. Lower times mean faster performances.</p>
+<div class="row"><span>2021</span><div class="track"><i style="width:100%"></i></div><span>1:03.40</span></div>
+<div class="row"><span>2022</span><div class="track"><i style="width:94%"></i></div><span>59.80</span></div>
+<div class="row"><span>2023</span><div class="track"><i style="width:90%"></i></div><span>57.30</span></div>
+<div class="row"><span>2024</span><div class="track"><i style="width:86%"></i></div><span>54.90</span></div>
+<div class="row"><span>2025</span><div class="track"><i style="width:84%"></i></div><span>53.61</span></div>
+<div class="row last"><span>2026</span><div class="track"><i style="width:82%"></i></div><span>52.48</span></div>
+</div></section>
+
+<section id="achievements"><div class="wrap">
+<p class="kicker">Every medal has a story</p>
+<h2>Achievements</h2>
+<div class="tl">
+<div><b>2026</b><ul><li>Gold – 100m Freestyle, Sample City Open</li></ul></div>
+<div><b>2025</b><ul><li>Silver – 200m Freestyle, Sample National Championships</li></ul></div>
+<div><b>2024</b><ul><li>Gold – 100m Freestyle, Sample Schools Meet</li><li>Team Captain, Sample Aquatic Club</li></ul></div>
+<div><b>2023</b><ul><li>Silver – 200m Freestyle, Sample Age Group Championships</li></ul></div>
+<div><b>2022</b><ul><li>Gold – 50m Freestyle, Sample Junior Cup</li></ul></div>
+<div><b>2021</b><ul><li>Gold – 100m Freestyle, Sample Junior Meet</li><li>Silver – 50m Freestyle, Sample Junior Cup</li></ul></div>
+<div><b>2020</b><ul><li>Bronze – 50m Freestyle, Sample Primary Schools Meet</li></ul></div>
+</div></div></section>
+
+<section id="training"><div class="wrap">
+<p class="kicker">Built through consistency</p>
+<h2>Training &amp; Character</h2>
+<p class="quote">Performance is built long before race day.</p>
+<div class="big"><div>6<span>Pool sessions</span></div><div>2<span>Dryland sessions</span></div></div>
+<p>My weekly routine includes:</p>
+<ul class="c" style="margin-top:10px"><li>6 pool sessions.</li><li>2 dryland training sessions.</li><li>Strength and endurance development.</li><li>Continuous work on consistency, teamwork, and time management.</li></ul>
+<p>Outside my own training, I also volunteer as a helper in beginner swimming classes.</p>
+<p style="margin-top:14px"><b>Because being a good athlete isn't only about how fast you swim. It's also about how you contribute.</b></p>
+</div></section>
+
+<section id="next"><div class="wrap">
+<p class="kicker">Looking ahead</p>
+<h2>The Next Chapter</h2>
+<p style="margin-top:14px;max-width:46ch">I'm proud of how far I've come, but I'm even more excited about what's ahead.</p>
+<div class="two">
+<div><h3>2027</h3><ul class="c"><li>Break the 51.80-second barrier in 100m Freestyle.</li><li>Complete my pre-university studies.</li><li>Pursue Psychology at IIUM.</li></ul></div>
+<div><h3>Beyond 2027</h3><ul class="c"><li>Compete as part of the IIUM swimming team.</li><li>Continue developing as a competitive swimmer.</li><li>Mentor and encourage the next generation of swimmers.</li></ul></div>
+</div>
+<p class="close">Different goals, one direction: keep growing.</p>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<p class="kicker">A glimpse behind the journey</p>
+<h2>Gallery &amp; Documents</h2>
+<p style="margin-top:12px;max-width:52ch">From training sessions to competition days, every moment is part of the bigger picture. Explore selected race highlights, certificates, and competition records.</p>
+<div class="gal">
+<figure class="photo"><img src="images/gallery1.jpg" alt="Sample image: training session at the pool" onerror="this.remove()"><figcaption>Training</figcaption></figure>
+<figure class="photo"><img src="images/gallery2.jpg" alt="Sample image: competition day" onerror="this.remove()"><figcaption>Competition day</figcaption></figure>
+<figure class="photo"><img src="images/gallery3.jpg" alt="Sample image: poolside moment" onerror="this.remove()"><figcaption>Poolside</figcaption></figure>
+</div>
+<p style="margin-top:26px">Certificates, official result sheets, and coach recommendations are available upon request.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<p class="kicker">Contact</p>
+<h2>Every Good Journey Starts With a Conversation.</h2>
+<p style="margin-top:14px;max-width:52ch">Whether you're a coach, university representative, fellow athlete, or someone who shares my passion for swimming, I'd love to connect.</p>
+<div class="links">
+<div><b>Email</b><a href="mailto:amir.karim@example.com">amir.karim@example.com</a></div>
+<div><b>Instagram</b><span>@your-handle</span></div>
+<div><b>LinkedIn</b><span>Your LinkedIn Profile</span></div>
+<div><b>Coach Contact</b><a href="mailto:coach.sample@example.com">coach.sample@example.com</a></div>
+</div>
+<a class="btn c" href="mailto:amir.karim@example.com">Email Amir</a>
+</div></section>
+
+<footer>© 2026 Amir Daniyal Karim. All rights reserved.<br>Portfolio demonstration – fictional athlete and sample information.</footer>
+</body>
+</html>
